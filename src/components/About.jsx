@@ -16,21 +16,20 @@ export default function About() {
           <div className="about-text">
             <p>
               I'm a backend engineer based in <strong>Bangalore, India</strong>, currently at Lytx
-              building event-driven distributed systems. I like taking{' '}
-              <span className="hl">end-to-end ownership of services</span> — from API design and
-              schema decisions to deployment and on-call debugging.
+              building event-driven distributed systems. My core stack is{' '}
+              <span className="hl">.NET, PostgreSQL, Kafka, Redis, and AWS</span> — I know these
+              tools well enough to debug them at 2 AM.
             </p>
             <p>
               Over the last year I've shipped a Kafka-based audit ingestion pipeline processing up
               to <span className="hl">2.4M events/day</span>, built a Driver Score service from
               scratch (domain model → APIs → UI), and migrated 3–5 services off a legacy .NET 3
-              monolith — cutting response times by ~85% in the process.
+              monolith — cutting response times by ~85%.
             </p>
             <p>
-              My main stack is <strong>.NET 8 and Java</strong> on the backend, PostgreSQL and
-              Redis for data, and <strong>AWS EKS</strong> with Kubernetes and ArgoCD for
-              infra. Outside of work I build small side tools — mostly in C# and JS — to scratch
-              my own itches.
+              I'm a strong <strong>team player</strong> — I'll unblock a teammate, jump into a
+              codebase I've never seen, or sit with a problem until it makes sense. Outside of work
+              I build small tools in C# to scratch my own itches, mostly with AI in the loop.
             </p>
           </div>
 

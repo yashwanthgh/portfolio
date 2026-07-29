@@ -1,23 +1,31 @@
 const GROUPS = [
   {
     label: 'Languages',
-    skills: ['Java', 'C#', 'SQL', 'TypeScript'],
-  },
-  {
-    label: 'Distributed Systems',
-    skills: ['Apache Kafka', 'Event-Driven Architecture', 'Microservices', 'REST APIs', 'Async Messaging', 'DLQ Patterns', 'Schema Design'],
+    skills: ['C#', 'SQL'],
   },
   {
     label: 'Backend',
-    skills: ['.NET Core / .NET 8', 'ASP.NET Web API', 'Java', 'REST APIs'],
+    skills: ['.NET Core / .NET 8', 'ASP.NET Web API', 'REST APIs', 'Microservices'],
+  },
+  {
+    label: 'Distributed Systems',
+    skills: ['Apache Kafka', 'Event-Driven Architecture', 'Async Messaging', 'DLQ Patterns', 'Schema Design'],
   },
   {
     label: 'Data & Storage',
-    skills: ['PostgreSQL', 'Microsoft SQL Server', 'Amazon Redshift', 'MongoDB', 'Redis', 'Apache Kafka'],
+    skills: ['PostgreSQL', 'Redis', 'Amazon Redshift', 'SQL Server', 'MongoDB', 'Materialized Views', 'Liquibase'],
+  },
+  {
+    label: 'Workflow & Orchestration',
+    skills: ['Apache Airflow', 'DAGs'],
   },
   {
     label: 'Cloud & DevOps',
     skills: ['AWS (EKS, S3, EC2)', 'Docker', 'Kubernetes', 'Helm', 'ArgoCD', 'Rancher', 'NewRelic', 'CI/CD'],
+  },
+  {
+    label: 'Also worked with',
+    skills: ['Java', 'Angular', 'TypeScript'],
   },
   {
     label: 'Practices & AI Tools',
@@ -32,11 +40,11 @@ export default function Skills() {
         <p className="section-label">Skills</p>
         <h2 className="section-title">Technical toolkit</h2>
         <p className="section-desc">
-          Technologies and practices I use to build and operate high-throughput backend systems.
+          My actual day-to-day stack. I'm comfortable owning backend problems end-to-end — debugging production, unblocking teammates, and figuring out what's broken before anyone else does.
         </p>
 
         <div className="skills-table">
-          {GROUPS.map((g, i) => (
+          {GROUPS.map(g => (
             <div className="skills-row" key={g.label}>
               <div className="skill-cat">{g.label}</div>
               <div className="skill-items">
