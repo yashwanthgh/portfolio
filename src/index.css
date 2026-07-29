@@ -771,9 +771,11 @@ a:hover { opacity: 0.8; }
   .hero-actions { flex-direction: column; }
   .btn-p, .btn-s { width: 100%; justify-content: center; }
 
-  /* skills table */
-  .skills-row { grid-template-columns: 1fr; gap: 0.4rem; padding: 1rem 1.25rem; }
-  .skill-cat  { padding-top: 0; }
+  /* skills table — stack on mobile */
+  .skills-table { border-radius: var(--radius-sm); }
+  .skills-row   { grid-template-columns: 1fr; gap: 0.3rem; padding: 0.9rem 1.1rem; }
+  .skill-cat    { padding-top: 0; color: var(--cyan); font-size: 0.7rem; }
+  .skill-items  { font-size: 0.84rem; }
 
   /* projects */
   .projects-grid { grid-template-columns: 1fr; }
