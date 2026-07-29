@@ -10,12 +10,19 @@ const links = [
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
+  const [dark, setDark] = useState(
+    () => !window.matchMedia('(prefers-color-scheme: light)').matches
+  )
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 50)
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light')
+  }, [dark])
 
   return (
     <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
@@ -30,7 +37,16 @@ export default function Navbar() {
             </li>
           ))}
           <li>
-            <a href="mailto:yugnasura@gmail.com" className="nav-hire">
+            <button
+              className="theme-toggle"
+              onClick={() => setDark(d => !d)}
+              aria-label="Toggle theme"
+            >
+              {dark ? '☀' : '☾'}
+            </button>
+          </li>
+          <li>
+            <a href="#contact" className="nav-hire">
               Hire Me
             </a>
           </li>
