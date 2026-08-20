@@ -44,7 +44,7 @@ export default function Hero() {
         </div>
 
         <p className="hero-summary">
-          Backend engineer with 2+ years building event-driven distributed systems end-to-end.
+          Backend engineer with 2.6+ years building event-driven distributed systems end-to-end.
           Designing resilient, high-throughput services on AWS EKS — from Kafka pipelines to
           zero-downtime microservice migrations.
         </p>
@@ -68,7 +68,7 @@ export default function Hero() {
             <span className="stat-label">API speedup</span>
           </div>
           <div className="stat-item">
-            <span className="stat-number">2+</span>
+            <span className="stat-number">2.6+</span>
             <span className="stat-label">years exp.</span>
           </div>
         </div>
