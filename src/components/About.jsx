@@ -21,7 +21,7 @@ export default function About() {
               tools well enough to debug them at 2 AM.
             </p>
             <p>
-              Over the last year I've shipped a Kafka-based audit ingestion pipeline processing up
+              Over the past two years I've shipped a Kafka-based audit ingestion pipeline processing up
               to <span className="hl">2.4M events/day</span>, built a Driver Score service from
               scratch (domain model → APIs → UI), and migrated 3–5 services off a legacy .NET 3
               monolith — cutting response times by ~85%.
