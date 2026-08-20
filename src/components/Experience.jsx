@@ -18,8 +18,9 @@ const PROJECTS = [
     stack: 'Java · .NET · Amazon Redshift · Redis · Angular',
     bullets: [
       'Delivered a production Driver Score service end-to-end — defined service domain, set up infrastructure, built REST APIs, integrated Amazon Redshift for analytics, and wired cross-service communication.',
-      'Built the Java backend using AI-assisted development (Claude, Cursor), accelerating delivery while owning architecture decisions, code review, and production correctness.',
+      'Took throughput from 15 RPS failing at a 54% error rate to 30 RPS with zero errors, and cut median response time from 32 s to 700 ms — profiled bottlenecks and iterated on fixes using Claude.',
       'Implemented Redis caching with targeted invalidation so freshly edited scores surface immediately — eliminated stale-read complaints from product.',
+      'Built the Java backend using AI-assisted development (Claude, Cursor), accelerating delivery while owning design decisions, code review, and production correctness.',
       'Delivered the Angular UI to Figma spec, partnering with design to ship a pixel-accurate, production-ready experience.',
     ],
   },
